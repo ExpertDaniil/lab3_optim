@@ -1,0 +1,566 @@
+{
+  "seed": 10018,
+  "variant": 13,
+  "goods": [
+    "Бумага",
+    "Картон",
+    "Плёнка",
+    "Скотч"
+  ],
+  "demand": [
+    77,
+    68,
+    89,
+    62
+  ],
+  "suppliers": [
+    {
+      "name": "П1",
+      "capacity": 118,
+      "threshold": 69,
+      "discount_pct": 8,
+      "fee": 451,
+      "prices": [
+        80,
+        140,
+        91,
+        138
+      ]
+    },
+    {
+      "name": "П2",
+      "capacity": 121,
+      "threshold": 61,
+      "discount_pct": 7,
+      "fee": 460,
+      "prices": [
+        87,
+        134,
+        111,
+        80
+      ]
+    },
+    {
+      "name": "П3",
+      "capacity": 121,
+      "threshold": 61,
+      "discount_pct": 7,
+      "fee": 482,
+      "prices": [
+        112,
+        96,
+        86,
+        77
+      ]
+    },
+    {
+      "name": "П4",
+      "capacity": 91,
+      "threshold": 74,
+      "discount_pct": 7,
+      "fee": 402,
+      "prices": [
+        111,
+        125,
+        117,
+        120
+      ]
+    },
+    {
+      "name": "П5",
+      "capacity": 123,
+      "threshold": 62,
+      "discount_pct": 14,
+      "fee": 327,
+      "prices": [
+        105,
+        126,
+        140,
+        85
+      ]
+    },
+    {
+      "name": "П6",
+      "capacity": 124,
+      "threshold": 65,
+      "discount_pct": 12,
+      "fee": 248,
+      "prices": [
+        92,
+        79,
+        118,
+        77
+      ]
+    },
+    {
+      "name": "П7",
+      "capacity": 104,
+      "threshold": 69,
+      "discount_pct": 13,
+      "fee": 362,
+      "prices": [
+        136,
+        72,
+        89,
+        119
+      ]
+    },
+    {
+      "name": "П8",
+      "capacity": 98,
+      "threshold": 72,
+      "discount_pct": 12,
+      "fee": 250,
+      "prices": [
+        113,
+        74,
+        131,
+        116
+      ]
+    },
+    {
+      "name": "П9",
+      "capacity": 92,
+      "threshold": 76,
+      "discount_pct": 14,
+      "fee": 345,
+      "prices": [
+        98,
+        77,
+        102,
+        128
+      ]
+    },
+    {
+      "name": "П10",
+      "capacity": 124,
+      "threshold": 70,
+      "discount_pct": 15,
+      "fee": 314,
+      "prices": [
+        80,
+        80,
+        71,
+        116
+      ]
+    },
+    {
+      "name": "П11",
+      "capacity": 130,
+      "threshold": 76,
+      "discount_pct": 8,
+      "fee": 498,
+      "prices": [
+        72,
+        122,
+        106,
+        140
+      ]
+    },
+    {
+      "name": "П12",
+      "capacity": 110,
+      "threshold": 64,
+      "discount_pct": 5,
+      "fee": 361,
+      "prices": [
+        93,
+        70,
+        76,
+        108
+      ]
+    },
+    {
+      "name": "П13",
+      "capacity": 87,
+      "threshold": 60,
+      "discount_pct": 15,
+      "fee": 369,
+      "prices": [
+        70,
+        135,
+        83,
+        77
+      ]
+    },
+    {
+      "name": "П14",
+      "capacity": 122,
+      "threshold": 81,
+      "discount_pct": 10,
+      "fee": 274,
+      "prices": [
+        104,
+        78,
+        129,
+        95
+      ]
+    },
+    {
+      "name": "П15",
+      "capacity": 102,
+      "threshold": 68,
+      "discount_pct": 12,
+      "fee": 380,
+      "prices": [
+        128,
+        95,
+        92,
+        107
+      ]
+    },
+    {
+      "name": "П16",
+      "capacity": 126,
+      "threshold": 67,
+      "discount_pct": 13,
+      "fee": 324,
+      "prices": [
+        124,
+        76,
+        103,
+        95
+      ]
+    },
+    {
+      "name": "П17",
+      "capacity": 110,
+      "threshold": 79,
+      "discount_pct": 11,
+      "fee": 215,
+      "prices": [
+        76,
+        130,
+        71,
+        109
+      ]
+    },
+    {
+      "name": "П18",
+      "capacity": 126,
+      "threshold": 73,
+      "discount_pct": 11,
+      "fee": 418,
+      "prices": [
+        137,
+        132,
+        123,
+        91
+      ]
+    },
+    {
+      "name": "П19",
+      "capacity": 128,
+      "threshold": 75,
+      "discount_pct": 14,
+      "fee": 534,
+      "prices": [
+        75,
+        138,
+        74,
+        130
+      ]
+    },
+    {
+      "name": "П20",
+      "capacity": 93,
+      "threshold": 80,
+      "discount_pct": 10,
+      "fee": 543,
+      "prices": [
+        99,
+        132,
+        119,
+        90
+      ]
+    },
+    {
+      "name": "П21",
+      "capacity": 126,
+      "threshold": 79,
+      "discount_pct": 12,
+      "fee": 460,
+      "prices": [
+        94,
+        77,
+        140,
+        109
+      ]
+    },
+    {
+      "name": "П22",
+      "capacity": 115,
+      "threshold": 84,
+      "discount_pct": 8,
+      "fee": 263,
+      "prices": [
+        120,
+        80,
+        135,
+        119
+      ]
+    },
+    {
+      "name": "П23",
+      "capacity": 128,
+      "threshold": 81,
+      "discount_pct": 10,
+      "fee": 433,
+      "prices": [
+        106,
+        124,
+        133,
+        99
+      ]
+    },
+    {
+      "name": "П24",
+      "capacity": 106,
+      "threshold": 64,
+      "discount_pct": 5,
+      "fee": 572,
+      "prices": [
+        83,
+        106,
+        128,
+        125
+      ]
+    },
+    {
+      "name": "П25",
+      "capacity": 104,
+      "threshold": 73,
+      "discount_pct": 10,
+      "fee": 528,
+      "prices": [
+        121,
+        74,
+        131,
+        90
+      ]
+    },
+    {
+      "name": "П26",
+      "capacity": 114,
+      "threshold": 81,
+      "discount_pct": 10,
+      "fee": 484,
+      "prices": [
+        113,
+        76,
+        83,
+        74
+      ]
+    },
+    {
+      "name": "П27",
+      "capacity": 99,
+      "threshold": 80,
+      "discount_pct": 10,
+      "fee": 286,
+      "prices": [
+        107,
+        133,
+        109,
+        124
+      ]
+    },
+    {
+      "name": "П28",
+      "capacity": 122,
+      "threshold": 80,
+      "discount_pct": 7,
+      "fee": 529,
+      "prices": [
+        140,
+        97,
+        70,
+        92
+      ]
+    },
+    {
+      "name": "П29",
+      "capacity": 89,
+      "threshold": 74,
+      "discount_pct": 12,
+      "fee": 404,
+      "prices": [
+        90,
+        92,
+        98,
+        78
+      ]
+    },
+    {
+      "name": "П30",
+      "capacity": 112,
+      "threshold": 67,
+      "discount_pct": 5,
+      "fee": 332,
+      "prices": [
+        101,
+        140,
+        140,
+        116
+      ]
+    },
+    {
+      "name": "П31",
+      "capacity": 120,
+      "threshold": 83,
+      "discount_pct": 8,
+      "fee": 538,
+      "prices": [
+        137,
+        112,
+        108,
+        111
+      ]
+    },
+    {
+      "name": "П32",
+      "capacity": 128,
+      "threshold": 66,
+      "discount_pct": 5,
+      "fee": 281,
+      "prices": [
+        121,
+        94,
+        84,
+        104
+      ]
+    },
+    {
+      "name": "П33",
+      "capacity": 119,
+      "threshold": 78,
+      "discount_pct": 14,
+      "fee": 538,
+      "prices": [
+        123,
+        137,
+        117,
+        123
+      ]
+    },
+    {
+      "name": "П34",
+      "capacity": 130,
+      "threshold": 63,
+      "discount_pct": 5,
+      "fee": 366,
+      "prices": [
+        127,
+        136,
+        138,
+        109
+      ]
+    },
+    {
+      "name": "П35",
+      "capacity": 123,
+      "threshold": 80,
+      "discount_pct": 14,
+      "fee": 339,
+      "prices": [
+        114,
+        71,
+        133,
+        74
+      ]
+    },
+    {
+      "name": "П36",
+      "capacity": 122,
+      "threshold": 66,
+      "discount_pct": 15,
+      "fee": 455,
+      "prices": [
+        72,
+        71,
+        78,
+        137
+      ]
+    },
+    {
+      "name": "П37",
+      "capacity": 113,
+      "threshold": 84,
+      "discount_pct": 10,
+      "fee": 266,
+      "prices": [
+        102,
+        117,
+        132,
+        99
+      ]
+    },
+    {
+      "name": "П38",
+      "capacity": 86,
+      "threshold": 66,
+      "discount_pct": 8,
+      "fee": 553,
+      "prices": [
+        72,
+        115,
+        121,
+        109
+      ]
+    },
+    {
+      "name": "П39",
+      "capacity": 103,
+      "threshold": 62,
+      "discount_pct": 13,
+      "fee": 242,
+      "prices": [
+        135,
+        137,
+        73,
+        84
+      ]
+    },
+    {
+      "name": "П40",
+      "capacity": 118,
+      "threshold": 77,
+      "discount_pct": 14,
+      "fee": 384,
+      "prices": [
+        115,
+        83,
+        140,
+        99
+      ]
+    }
+  ],
+  "base_count": 5,
+  "sizes": [
+    5,
+    10,
+    20,
+    40
+  ],
+  "scenarios": [
+    {
+      "name": "Базовый",
+      "demand_factor": 1,
+      "capacity_factors": {}
+    },
+    {
+      "name": "Дефицитный",
+      "demand_factor": 1,
+      "capacity_factors": {
+        "П1": 0.5
+      }
+    },
+    {
+      "name": "Стрессовый",
+      "demand_factor": 1.2,
+      "capacity_factors": {
+        "П1": 0.5
+      }
+    }
+  ]
+}
